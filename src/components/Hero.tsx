@@ -28,13 +28,13 @@ const Hero = () => {
           <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in">
             Hi, I'm{' '}
             <span className="bg-gradient-to-r from-blue-light to-accent bg-clip-text text-transparent">
-              Alex Johnson
+              Vedang Bhange
             </span>
           </h1>
           
           <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl mx-auto animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            Full Stack Developer & UI/UX Designer passionate about creating beautiful, 
-            functional digital experiences that make a difference.
+            Software Engineer specializing in .NET Core, ReactJS, and modern web technologies. 
+            Passionate about building scalable solutions and mentoring junior developers.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12 animate-fade-in" style={{ animationDelay: '0.4s' }}>

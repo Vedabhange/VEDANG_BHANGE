@@ -7,26 +7,26 @@ import { ExternalLink, Github } from 'lucide-react';
 const Projects = () => {
   const projects = [
     {
-      title: "E-Commerce Platform",
-      description: "A full-stack e-commerce solution with React, Node.js, and MongoDB. Features include user authentication, payment processing, and admin dashboard.",
-      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop",
-      technologies: ["React", "Node.js", "MongoDB", "Stripe"],
+      title: "Content Engine System",
+      description: "Built a comprehensive system for user enablement and training, enabling content creation, updates, reviews, and publishing workflows to streamline organizational learning.",
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=300&fit=crop",
+      technologies: ["C#", ".NET Core", "ReactJS", "TypeScript", "MSSQL"],
       liveUrl: "#",
       githubUrl: "#"
     },
     {
-      title: "Task Management App",
-      description: "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
-      image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=500&h=300&fit=crop",
-      technologies: ["Vue.js", "Firebase", "Vuetify", "Socket.io"],
+      title: "Send Notification Module",
+      description: "Developed an in-house notification system that handles sending mechanisms for users and roles, improving communication efficiency within the organization.",
+      image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=500&h=300&fit=crop",
+      technologies: ["C#", ".NET Core", "Entity Framework", "MSSQL"],
       liveUrl: "#",
       githubUrl: "#"
     },
     {
-      title: "Weather Dashboard",
-      description: "An intuitive weather dashboard that provides real-time weather data, forecasts, and interactive maps using multiple weather APIs.",
-      image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=300&fit=crop",
-      technologies: ["React", "TypeScript", "OpenWeather API", "Chart.js"],
+      title: "REST API Migration",
+      description: "Led the migration of APIs from .NET Framework to .NET Core with Entity Framework, achieving 20% reduction in response times and 25% reduction in failures.",
+      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=500&h=300&fit=crop",
+      technologies: [".NET Core", "Entity Framework", "C#", "REST APIs"],
       liveUrl: "#",
       githubUrl: "#"
     }

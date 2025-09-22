@@ -5,43 +5,43 @@ import { Progress } from '@/components/ui/progress';
 const Skills = () => {
   const skillCategories = [
     {
-      title: "Frontend Technologies",
+      title: "Programming Languages",
       skills: [
-        { name: "React.js", level: 95 },
+        { name: "C#", level: 95 },
         { name: "TypeScript", level: 90 },
-        { name: "Vue.js", level: 85 },
-        { name: "Next.js", level: 88 },
-        { name: "Tailwind CSS", level: 92 }
+        { name: "JavaScript", level: 88 },
+        { name: "Java", level: 80 },
+        { name: "Python", level: 75 }
       ]
     },
     {
-      title: "Backend Technologies",
+      title: "Frameworks & Libraries",
       skills: [
-        { name: "Node.js", level: 90 },
-        { name: "Python", level: 85 },
-        { name: "Express.js", level: 88 },
-        { name: "GraphQL", level: 82 },
-        { name: "REST APIs", level: 95 }
+        { name: ".NET Core", level: 95 },
+        { name: "ReactJS", level: 90 },
+        { name: "Entity Framework", level: 88 },
+        { name: "Redux", level: 85 },
+        { name: "Backbone.js", level: 80 }
       ]
     },
     {
-      title: "Database & Cloud",
+      title: "Databases & Search",
       skills: [
-        { name: "MongoDB", level: 88 },
+        { name: "MSSQL", level: 90 },
         { name: "PostgreSQL", level: 85 },
-        { name: "AWS", level: 80 },
-        { name: "Firebase", level: 90 },
-        { name: "Docker", level: 75 }
+        { name: "MySQL", level: 85 },
+        { name: "ElasticSearch", level: 80 },
+        { name: "MongoDB", level: 75 }
       ]
     },
     {
-      title: "Design & Tools",
+      title: "Tools & Methodologies",
       skills: [
-        { name: "Figma", level: 90 },
-        { name: "Adobe XD", level: 85 },
         { name: "Git", level: 95 },
-        { name: "Webpack", level: 80 },
-        { name: "Jest", level: 88 }
+        { name: "Jenkins", level: 88 },
+        { name: "JIRA", level: 90 },
+        { name: "Scrum/Agile", level: 92 },
+        { name: "jQuery", level: 85 }
       ]
     }
   ];
@@ -93,9 +93,9 @@ const Skills = () => {
           <h3 className="text-2xl font-semibold mb-8 text-foreground">Additional Competencies</h3>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              "Agile/Scrum", "Team Leadership", "Code Review", "CI/CD", "Testing", 
-              "Performance Optimization", "SEO", "Accessibility", "Responsive Design", 
-              "API Design", "Database Design", "System Architecture"
+              "Complex SQL Queries", "LINQ", "API Architecture", "System Migration", "Code Mentoring", 
+              "Integration Testing", "Database Optimization", "Authentication Systems", "Handlebars", 
+              "Gulp", "Cross-functional Collaboration", "Stakeholder Communication"
             ].map((skill, index) => (
               <span 
                 key={index} 

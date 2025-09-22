@@ -6,61 +6,61 @@ import { Award, Calendar, MapPin } from 'lucide-react';
 const Achievements = () => {
   const achievements = [
     {
-      title: "Best Developer Award 2023",
-      organization: "TechCorp Inc.",
-      date: "December 2023",
-      location: "San Francisco, CA",
-      description: "Recognized for outstanding performance and innovative solutions that improved system efficiency by 40%.",
-      type: "Award"
+      title: "Master of Computer Applications (MCA)",
+      organization: "Vishwakarma Institute of Technology, Pune",
+      date: "2021 - 2023",
+      location: "Pune, India",
+      description: "Graduated with exceptional academic performance, achieving 9.4 CGPA and strong foundation in software engineering principles.",
+      type: "Education"
     },
     {
-      title: "Certified AWS Solutions Architect",
-      organization: "Amazon Web Services",
-      date: "August 2023",
-      location: "Online",
-      description: "Professional certification demonstrating expertise in designing distributed systems on AWS.",
-      type: "Certification"
+      title: "IEEE Research Publication",
+      organization: "IEEE Xplore",
+      date: "Published 2023",
+      location: "Digital Library",
+      description: "Published research paper in IEEE Xplore digital library, contributing to academic knowledge in computer science and technology.",
+      type: "Research"
     },
     {
-      title: "Open Source Contributor",
-      organization: "React.js Community",
+      title: "Bachelor of Computer Applications (BCA)",
+      organization: "Modern College of Arts, Science & Commerce",
+      date: "2017 - 2020",
+      location: "Pune, India",
+      description: "Completed undergraduate degree with 9.1 CGPA, building strong programming and analytical foundations.",
+      type: "Education"
+    },
+    {
+      title: "API Performance Optimization",
+      organization: "HealthLevel India Pvt. Ltd.",
+      date: "2022 - Present",
+      location: "Pune, India",
+      description: "Achieved 25% reduction in API failures and 20% improvement in response times through .NET Core migration and optimization.",
+      type: "Achievement"
+    },
+    {
+      title: "Database Automation Success",
+      organization: "HealthLevel India Pvt. Ltd.",
+      date: "2023",
+      location: "Pune, India",
+      description: "Reduced manual DB schema creation effort by 90% through C# Bootstrapper automation and improved efficiency by 15%.",
+      type: "Achievement"
+    },
+    {
+      title: "Technical Leadership",
+      organization: "HealthLevel India Pvt. Ltd.",
       date: "Ongoing",
-      location: "Global",
-      description: "Active contributor to React ecosystem with multiple accepted pull requests and community involvement.",
+      location: "Pune, India",
+      description: "Successfully mentoring junior developers and driving agile delivery while leading complex technical migrations.",
       type: "Recognition"
-    },
-    {
-      title: "Hackathon Winner",
-      organization: "DevFest 2022",
-      date: "October 2022",
-      location: "New York, NY",
-      description: "First place winner for developing an innovative AI-powered productivity application in 48 hours.",
-      type: "Competition"
-    },
-    {
-      title: "Google Developer Expert",
-      organization: "Google",
-      date: "June 2022",
-      location: "Mountain View, CA",
-      description: "Selected as a Google Developer Expert for web technologies, joining an elite community of developers.",
-      type: "Recognition"
-    },
-    {
-      title: "Full Stack Web Development",
-      organization: "FreeCodeCamp",
-      date: "March 2020",
-      location: "Online",
-      description: "Completed comprehensive 300-hour curriculum covering modern web development technologies.",
-      type: "Certification"
     }
   ];
 
   const getTypeColor = (type: string) => {
     switch (type) {
-      case 'Award': return 'bg-yellow-100 text-yellow-800';
-      case 'Certification': return 'bg-blue-100 text-blue-800';
-      case 'Recognition': return 'bg-green-100 text-green-800';
-      case 'Competition': return 'bg-purple-100 text-purple-800';
+      case 'Education': return 'bg-blue-100 text-blue-800';
+      case 'Research': return 'bg-purple-100 text-purple-800';
+      case 'Achievement': return 'bg-green-100 text-green-800';
+      case 'Recognition': return 'bg-yellow-100 text-yellow-800';
       default: return 'bg-gray-100 text-gray-800';
     }
   };

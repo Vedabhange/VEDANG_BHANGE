@@ -23,7 +23,7 @@ const Index = () => {
       <footer className="bg-navy text-white py-8">
         <div className="container mx-auto px-6 text-center">
           <p className="text-white/80">
-            © 2024 Alex Johnson. Built with React, TypeScript, and Tailwind CSS.
+            © 2024 Vedang Uday Bhange. Built with React, TypeScript, and Tailwind CSS.
           </p>
         </div>
       </footer>

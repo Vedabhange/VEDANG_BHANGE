@@ -10,19 +10,19 @@ const Contact = () => {
     {
       icon: <Mail className="w-6 h-6" />,
       title: "Email",
-      value: "alex.johnson@email.com",
-      href: "mailto:alex.johnson@email.com"
+      value: "bhangevedang@gmail.com",
+      href: "mailto:bhangevedang@gmail.com"
     },
     {
       icon: <Phone className="w-6 h-6" />,
       title: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567"
+      value: "+91 9527991261",
+      href: "tel:+919527991261"
     },
     {
       icon: <MapPin className="w-6 h-6" />,
       title: "Location",
-      value: "San Francisco, CA",
+      value: "Pune, India",
       href: "#"
     }
   ];
@@ -91,10 +91,11 @@ const Contact = () => {
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
               <h4 className="text-lg font-semibold mb-3 text-white">Why Work With Me?</h4>
               <ul className="space-y-2 text-white/90 text-sm">
-                <li>• Fast response time (usually within 24 hours)</li>
-                <li>• Clear communication throughout the project</li>
-                <li>• Quality code with comprehensive documentation</li>
-                <li>• Ongoing support and maintenance</li>
+                <li>• 2.9+ years of professional software development experience</li>
+                <li>• Expertise in .NET Core, ReactJS, and modern web technologies</li>
+                <li>• Proven track record of system optimization and performance improvement</li>
+                <li>• Experience in mentoring junior developers and agile delivery</li>
+                <li>• Published research in IEEE Xplore digital library</li>
               </ul>
             </div>
           </div>

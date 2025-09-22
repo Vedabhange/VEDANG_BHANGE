@@ -35,28 +35,28 @@ const About = () => {
               About Me
             </h2>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              I'm a passionate full-stack developer with over 5 years of experience in creating 
-              digital solutions that combine beautiful design with robust functionality. My journey 
-              in tech started with a curiosity about how things work, and it has evolved into a 
-              career dedicated to building products that make a positive impact.
+              I'm a dedicated Software Engineer with 2.9 years of experience at HealthLevel India Pvt. Ltd., 
+              specializing in .NET Core, ReactJS, and modern web technologies. My expertise includes 
+              API architecture refinement, database optimization, and leading technical migrations 
+              that significantly improve system performance and maintainability.
             </p>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              When I'm not coding, you'll find me exploring new technologies, contributing to 
-              open-source projects, or sharing knowledge with the developer community. I believe 
-              in continuous learning and staying up-to-date with the latest industry trends.
+              I hold an MCA from Vishwakarma Institute of Technology with a 9.4 CGPA and have published 
+              research in IEEE Xplore. I'm passionate about mentoring junior developers, driving agile 
+              delivery, and implementing solutions that reduce manual effort and improve system efficiency.
             </p>
             <div className="flex items-center space-x-4">
               <div className="text-center">
-                <div className="text-2xl font-bold text-primary">50+</div>
-                <div className="text-sm text-muted-foreground">Projects Completed</div>
+                <div className="text-2xl font-bold text-primary">25%</div>
+                <div className="text-sm text-muted-foreground">API Failure Reduction</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-primary">5+</div>
+                <div className="text-2xl font-bold text-primary">2.9+</div>
                 <div className="text-sm text-muted-foreground">Years Experience</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-primary">100%</div>
-                <div className="text-sm text-muted-foreground">Client Satisfaction</div>
+                <div className="text-2xl font-bold text-primary">9.4</div>
+                <div className="text-sm text-muted-foreground">MCA CGPA</div>
               </div>
             </div>
           </div>
