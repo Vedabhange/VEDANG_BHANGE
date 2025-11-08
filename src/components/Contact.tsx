@@ -28,8 +28,8 @@ const Contact = () => {
   ];
 
   const socialLinks = [
-    { icon: <Github className="w-5 h-5" />, href: "#", label: "GitHub" },
-    { icon: <Linkedin className="w-5 h-5" />, href: "#", label: "LinkedIn" },
+    { icon: <Github className="w-5 h-5" />, href: "https://github.com/Vedabhange", label: "GitHub" },
+    { icon: <Linkedin className="w-5 h-5" />, href: "https://www.linkedin.com/in/vedang-bhange/", label: "LinkedIn" },
     { icon: <Twitter className="w-5 h-5" />, href: "#", label: "Twitter" }
   ];
 
@@ -37,10 +37,10 @@ const Contact = () => {
     <section id="contact" className="py-20 bg-[var(--gradient-primary)]">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 ">
             Get In Touch
           </h2>
-          <p className="text-xl text-white/90 max-w-2xl mx-auto">
+          <p className="text-xl max-w-2xl mx-auto">
             Have a project in mind or want to collaborate? I'd love to hear from you. 
             Let's create something amazing together.
           </p>
@@ -50,13 +50,13 @@ const Contact = () => {
           {/* Contact Information */}
           <div className="space-y-8 animate-fade-in">
             <div>
-              <h3 className="text-2xl font-semibold mb-6 text-white">Let's Connect</h3>
+              <h3 className="text-2xl font-semibold mb-6 ">Let's Connect</h3>
               <div className="space-y-4">
                 {contactInfo.map((item, index) => (
                   <a
                     key={index}
                     href={item.href}
-                    className="flex items-center space-x-4 text-white/90 hover:text-white transition-colors duration-200 group"
+                    className="flex items-center space-x-4 transition-colors duration-200 group"
                   >
                     <div className="p-3 bg-white/10 rounded-lg group-hover:bg-white/20 transition-colors duration-200">
                       {item.icon}
@@ -71,7 +71,7 @@ const Contact = () => {
             </div>
 
             <div>
-              <h4 className="text-lg font-semibold mb-4 text-white">Follow Me</h4>
+              <h4 className="text-lg font-semibold mb-4 ">Follow Me</h4>
               <div className="flex space-x-4">
                 {socialLinks.map((social, index) => (
                   <a
@@ -79,7 +79,7 @@ const Contact = () => {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-3 bg-white/10 rounded-lg text-white/90 hover:bg-white/20 hover:text-white transition-all duration-200 hover:scale-105"
+                    className="p-3 bg-white/10 rounded-lg transition-all duration-200 hover:scale-105"
                     aria-label={social.label}
                   >
                     {social.icon}
@@ -89,9 +89,9 @@ const Contact = () => {
             </div>
 
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
-              <h4 className="text-lg font-semibold mb-3 text-white">Why Work With Me?</h4>
-              <ul className="space-y-2 text-white/90 text-sm">
-                <li>• 2.9+ years of professional software development experience</li>
+              <h4 className="text-lg font-semibold mb-3 ">Why Work With Me?</h4>
+              <ul className="space-y-2  text-sm">
+                <li>• 3+ years of professional software development experience</li>
                 <li>• Expertise in .NET Core, ReactJS, and modern web technologies</li>
                 <li>• Proven track record of system optimization and performance improvement</li>
                 <li>• Experience in mentoring junior developers and agile delivery</li>

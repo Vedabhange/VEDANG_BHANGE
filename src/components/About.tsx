@@ -35,7 +35,7 @@ const About = () => {
               About Me
             </h2>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              I'm a dedicated Software Engineer with 2.9 years of experience at HealthLevel India Pvt. Ltd., 
+              I'm a dedicated Software Engineer with 3+ years of experience at HealthLevel India Pvt. Ltd., 
               specializing in .NET Core, ReactJS, and modern web technologies. My expertise includes 
               API architecture refinement, database optimization, and leading technical migrations 
               that significantly improve system performance and maintainability.

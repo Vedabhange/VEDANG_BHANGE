@@ -16,8 +16,9 @@ const Achievements = () => {
     {
       title: "IEEE Research Publication",
       organization: "IEEE Xplore",
+      url: "https://ieeexplore.ieee.org/document/10146655",
       date: "Published 2023",
-      location: "Digital Library",
+      location: "Mumbai, India ",
       description: "Published research paper in IEEE Xplore digital library, contributing to academic knowledge in computer science and technology.",
       type: "Research"
     },
@@ -93,7 +94,13 @@ const Achievements = () => {
               <CardContent className="pt-0">
                 <div className="space-y-3">
                   <div className="text-sm font-medium text-primary">
-                    {achievement.organization}
+                    {achievement.url ? (
+                      <a href={achievement.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary/80">
+                        {achievement.organization}
+                      </a>
+                    ) : (
+                      achievement.organization
+                    )}
                   </div>
                   
                   <div className="flex items-center text-sm text-muted-foreground space-x-4">
