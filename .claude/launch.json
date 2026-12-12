@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\Vedang Bhange\\AppData\\Local\\Temp\\claude\\s\\092045624349\\scratchpad\\serve.ps1"],
+      "port": 5517
+    }
+  ]
+}
